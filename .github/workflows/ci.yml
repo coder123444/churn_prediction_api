@@ -28,7 +28,7 @@ jobs:
         run: python model/train.py
 
       - name: Run tests
-        run: pytest tests/ -v
+        run: python -m pytest tests/ -v
 
       - name: Build Docker image
         run: docker build -t churn-api:ci .
