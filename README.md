@@ -1,7 +1,7 @@
 # Customer Churn Prediction API
 
 An end-to-end machine learning system that predicts telecom customer churn and
-serves predictions in real time via a REST API — built to demonstrate the
+serves predictions in real time via a REST API  built to demonstrate the
 full ML lifecycle, not just model training in a notebook.
 
 **Pipeline:** raw data → preprocessing → ensemble model comparison → best
@@ -32,7 +32,7 @@ app/main.py (FastAPI)         Loads the artifact at startup, exposes
                                /predict and /health endpoints
       │
       ▼
-Docker + docker-compose        One-command containerized deployment
+Docker + docker-compose        One command containerized deployment
       │
       ▼
 GitHub Actions CI              Retrains, tests, and builds the image
