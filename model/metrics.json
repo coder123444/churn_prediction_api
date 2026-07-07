@@ -1,0 +1,20 @@
+{
+  "comparison": {
+    "random_forest": {
+      "roc_auc": 0.8435,
+      "accuracy": 0.8055,
+      "f1": 0.581
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8432,
+      "accuracy": 0.8027,
+      "f1": 0.5826
+    },
+    "xgboost": {
+      "roc_auc": 0.842,
+      "accuracy": 0.7963,
+      "f1": 0.5723
+    }
+  },
+  "best_model": "random_forest"
+}
